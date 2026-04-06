@@ -2,10 +2,7 @@
 using namespace std;
 
 int main(){
-
-
-
-cout<<"hello world"<<endl;
+cout<<"Thameslink.org"<<endl;
 return 0;
 
 }
